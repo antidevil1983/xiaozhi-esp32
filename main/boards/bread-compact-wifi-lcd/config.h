@@ -43,7 +43,7 @@
 #define DISPLAY_CS_PIN        GPIO_NUM_41
 
 
-#ifdef CONFIG_LCD_ST7789_240X320
+
 #define LCD_TYPE_GC9A01_SERIAL
 #define DISPLAY_WIDTH   240
 #define DISPLAY_HEIGHT  240
@@ -56,7 +56,7 @@
 #define DISPLAY_OFFSET_Y  0
 #define DISPLAY_BACKLIGHT_OUTPUT_INVERT false
 #define DISPLAY_SPI_MODE 0
-#endif
+
 #define LAMP_GPIO GPIO_NUM_18
 #endif // _BOARD_CONFIG_H_
 
