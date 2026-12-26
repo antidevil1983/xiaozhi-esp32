@@ -57,13 +57,9 @@
 #define DISPLAY_BACKLIGHT_OUTPUT_INVERT false
 #define DISPLAY_SPI_MODE 0
 #endif
-
+#define LAMP_GPIO GPIO_NUM_18
 #endif // _BOARD_CONFIG_H_
 
 
 
 
-
-
-
-//build
